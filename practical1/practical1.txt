@@ -1,15 +1,76 @@
-A client is a computer, laptop, workstation, or mobile device that users use to access applications and services. It sends requests to a server and relies on the server for resources such as files, databases, printers, and applications.
-A Server is a computer or software program that provides services, resources, or data to other computers (called clients) over a network.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Program: 
+1. Definition of Client–Server Architecture
+Client–Server Architecture is a network model in which a client requests services or resources from a server, and the server processes the request and sends a response to the client.
+  a. Client: A device or application that requests information or services from a server.
+b. Server: A computer or software that receives requests, processes them, and provides the required information.
+  c. Network: The medium through which the client and server communicate.
+Working:
+1. The client sends a request to the server.
+2. The server receives and processes the request.
+3. The server sends a response to the client.
+4. The client displays the received information.
+Example: When we open Google Chrome and search for something on Google, the browser acts as the client, and Google’s servers process the request and return the search results.
+2. Examples of Client–Server Architecture
+Some common examples are:
+1. Web Browsing: A web browser requests a webpage from a web server.
+2. Email Services: An email application communicates with mail servers to send and receive emails.
+3. Online Banking: A banking application sends requests to the bank’s server to retrieve account information.
+4. Online Shopping: Shopping websites communicate with servers to display products and process orders.
+5. Online Gaming: A game client communicates with a game server to exchange player information.
+6. File Sharing: A client requests files stored on a remote server.
+7. Types of Client–Server Architecture
+Client–Server Architecture can be divided into the following types:
+A. Two-Tier Architecture: In two-tier architecture, the client communicates directly with the server.
+Components:
+1. Client
+2. Server or database server
 
+Example: A desktop application that directly accesses a database server.
+B. Three-Tier Architecture: In three-tier architecture, the system is divided into three layers.
+Components:
+1. Presentation Layer: Displays information to the user.
+2. Application Layer: Processes requests and performs business logic.
+3. Database Layer: Stores and manages data.
+Example: An online shopping website where the browser communicates with an application server, which accesses the database.
+C. N-Tier Architecture: N-tier architecture divides an application into multiple layers or tiers to manage different tasks.
+Example: A large banking application containing separate web, application, authentication, and database servers.
+Advantages of Client–Server Architecture:
+* Centralized data management.
+* Easy sharing of resources.
+* Better control over data and security.
+* Easy maintenance and updates.
+* Supports multiple clients.
+4. HTTP Request and HTTP Response
+ A. HTTP Request: An HTTP request is a message sent by a client to a web server to request a resource or perform an action.
+    Main components of an HTTP request:
+    1. Request Method: Specifies the action to perform.
+    2. URL: Specifies the address of the requested resource.
+    3. Headers: Provide additional information about the request.
+    4. Body: Contains data sent to the server, mainly with methods such as POST and PUT.
+ B. HTTP Response: An HTTP response is a message sent by the server to the client after processing        an HTTP request.
 
+   Main components of an HTTP response:
+   1. Status Code: Indicates the result of the request.
+   2. Headers: Provide information about the response.
+   3. Body: Contains the requested webpage, data, or an error message.
+   Example: When a browser requests a webpage and the server successfully provides it, the server may return the status code 200 OK.
+5. Observing HTTP Requests and Responses Using Browser Developer Tools
 
-Types of client-server architecture are:
-2-Tier Architecture (Client ↔ Server)
-   In a 2-tier architecture, the application is divided between two systems:
-              Client (User's Computer)
-              Server (Database Server)
-3-tier architecture
-   3-tier architecture, the application is divided into three separate layers, each        running independently.
-              Presentation layer
-              Database layer
+Browser Developer Tools help us inspect HTTP requests and responses when we visit a website.
+Procedure:
+1. Open a web browser such as Google Chrome.
+2. Visit any website, for example, https://www.example.com.
+3. Right-click on the webpage and select Inspect.
+4. Open the Network tab.
+5. Refresh the webpage to capture network activity.
+6. Click on any request in the list.
+7. Open the Headers section to observe the request URL, request method, status code, and response headers.
+8. Check the Payload section, if available, to view data sent with the request.
+9. Open the Response or Preview section to view the server’s response.
 
+Observations:
+* The Network tab displays requests made by the browser.
+* The Request Method shows the type of HTTP request.
+* The Status Code indicates whether the request succeeded or failed.
+* The Response section displays the data returned by the server.
