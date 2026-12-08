@@ -1,0 +1,1 @@
+Aim: To create an online college course webpage using meta tags, favicon, page title, semantic HTML elements, headings, and basic SEO practices.
