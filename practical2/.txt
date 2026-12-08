@@ -1,0 +1,1 @@
+Aim: To implement HTML5 form validation using attributes like required, pattern, min, max, minlength, maxlength, and email to ensure correct user input.
