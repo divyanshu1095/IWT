@@ -1,5 +1,4 @@
-Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
-Program: 
+
 1. Definition of Client–Server Architecture
 Client–Server Architecture is a network model in which a client requests services or resources from a server, and the server processes the request and sends a response to the client.
   a. Client: A device or application that requests information or services from a server.
